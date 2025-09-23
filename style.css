@@ -102,3 +102,40 @@ header .container {
     max-width: 450px;
     gap: 10px;
 }
+
+.information .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+.information {
+    padding-top: 40px;
+    padding-bottom: 100px;
+}
+.information-header {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+}
+
+.information-images {
+    display: flex;
+    gap: 40px;
+}
+
+.information-picture {
+    height: 150px;
+    width: 150px;
+    border: solid 4px #3882f6;
+    border-radius: 10px;
+}
+
+.information-item {
+    display: flex;
+    flex-direction: column;
+    max-width: 150px;
+    text-align: center;
+    gap: 5px;
+}
