@@ -73,8 +73,8 @@ header .container {
     background-color: #3882f6;
     color: #E5E7EB;
     font-size: 18px;
-    padding: 5px 20px;
-    font-weight: bold;
+    padding: 5px 25px;
+    font-weight: 600;
     border-radius: 10px;
     border: none;
     width: fit-content;
@@ -170,4 +170,58 @@ header .container {
     font-weight: 900;
     color: #1F2937;
     align-self: flex-end;
+}
+
+.cta .container {
+    display: flex;
+    justify-content: center;
+}
+.cta {
+    padding: 100px 100px;
+}
+.call-to-action {
+    background-color: #3882f6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 150px;
+    padding: 50px 150px;
+    border-radius: 10px;
+}
+
+.cta-text1 {
+    font-size: 24px;
+    color: #F9FAF8;
+    font-weight: bold;
+}
+
+.cta-text2 {
+    color: #F9FAF8;
+}
+
+.cta-button {
+    background-color: #3882f6;
+    color: #E5E7EB;
+    font-size: 18px;
+    padding: 5px 25px;
+    font-weight: 600;
+    border-radius: 10px;
+    border: 2px solid white;
+    width: fit-content;
+}
+
+footer {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+footer .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer {
+    color: #E5E7EB;
+    font-size: 18px;
 }
